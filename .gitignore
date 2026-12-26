@@ -1,0 +1,14 @@
+# MATLAB temporary and backup files
+*.asv
+*.m~
+*.autosave
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor temporary files
+*.swp
+.vscode/
