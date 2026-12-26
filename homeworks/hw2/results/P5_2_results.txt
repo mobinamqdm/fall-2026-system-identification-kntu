@@ -1,0 +1,18 @@
+Problem 5.2 | amplitude = 1.500, phase = 0.400 rad
+Benchmark omega = 0.370000 rad/sample
+MATLAB version: 23.2.0.2428915 (R2023b) Update 4
+Timing using timeit, in seconds; allocation included.
+
+         N     vector sin       loop sin     recurrence       loop/rec     vector/rec
+      1000    1.10552e-05     1.9292e-05    2.79308e-06        6.90707        3.95807
+     10000   4.050951e-05   0.0002044353   2.589467e-05        7.89488        1.56440
+    100000   0.0002361753    0.001998522   0.0002604469        7.67343        0.90681
+   1000000    0.004807322     0.02173222    0.003903522        5.56734        1.23153
+
+A ratio > 1 means recurrence was faster than the compared method.
+
+Accuracy test N = 1000000 (reference: double-precision direct sin)
+         omega   max abs error       RMS error  last abs error    max residual
+    0.00100000   1.1640745e-08   4.7868862e-09   2.2782014e-09   1.1102230e-16
+    0.37000000   2.8104011e-10   9.3257435e-11   1.9295343e-10   1.1102230e-16
+    3.14059265   1.2262651e-08   4.9003049e-09   1.0286356e-08   1.1102230e-16

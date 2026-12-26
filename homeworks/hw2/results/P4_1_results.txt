@@ -1,0 +1,24 @@
+Problem 4.1(e): lambda^2 = 0.100, zeta = 2.00
+Coordinates: Delta a and Delta b; center = (0,0).
+Gaussian joint probability: 0.63212056
+
+t = 1,...,N, N = 3, sample count = 3
+P = [0.2333333333  -0.1000000000; -0.1000000000  0.0500000000]
+rho = -0.9258200998, semiaxes = [0.7447462722, 0.1096341951]
+Major-axis orientation (deg) = -23.744776, ellipse check = 2.220e-15
+
+t = 1,...,N, N = 8, sample count = 8
+P = [0.0607142857  -0.0107142857; -0.0107142857  0.0023809524]
+rho = -0.8911327887, semiaxes = [0.3538925256, 0.0308310962]
+Major-axis orientation (deg) = -10.085327, ellipse check = 1.776e-15
+
+t = -N,...,N, N = 3, sample count = 7
+P = [0.0142857143  0.0000000000; 0.0000000000  0.0035714286]
+rho = 0.0000000000, semiaxes = [0.1690308509, 0.0845154255]
+Major-axis orientation (deg) = 0.000000, ellipse check = 8.882e-16
+
+t = -N,...,N, N = 8, sample count = 17
+P = [0.0058823529  0.0000000000; 0.0000000000  0.0002450980]
+rho = 0.0000000000, semiaxes = [0.1084652289, 0.0221403721]
+Major-axis orientation (deg) = 0.000000, ellipse check = 6.661e-16
+
